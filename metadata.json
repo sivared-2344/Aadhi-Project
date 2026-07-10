@@ -1,0 +1,6 @@
+{
+  "name": "aadhi Store",
+  "description": "An interactive multi-category shopping application built with React and Tailwind CSS, featuring groceries, electronics, dresses, jewelry, and country-wise local pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
