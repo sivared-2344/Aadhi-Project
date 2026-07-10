@@ -4,6 +4,7 @@ import {
   ShoppingBag, Sparkles, SlidersHorizontal, Heart, 
   X, BadgeAlert, RefreshCw, Star, ArrowRight, ShieldCheck 
 } from 'lucide-react';
+
 import { PRODUCTS, COUNTRIES } from './data';
 import { Product, CartItem, FilterState, Coupon, CountryConfig } from './types';
 import Header from './components/Header';
